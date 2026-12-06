@@ -315,7 +315,7 @@ This project is designed for static hosting. Works perfectly on:
 
 ## License
 
-[Unlicense](LICENSE). This is free and unencumbered software released into the public domain. Do whatever you want with it.
+[Unlicense](License). This is free and unencumbered software released into the public domain. Do whatever you want with it.
 
 ---
 
